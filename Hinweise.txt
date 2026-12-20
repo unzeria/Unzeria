@@ -1,0 +1,10 @@
+OpenTick × UNZERIA Fusion | Windows
+Zeitrahmen über den Pfeil auswählen. Sterne speichern Favoriten in diesem Browser, sofern lokaler Speicher verfügbar ist. Der aktive Zeitraum bleibt auch ohne Stern sichtbar.
+6m und 9m basieren auf 3m, 45m auf 15m, 3h auf 1h und 3T auf Tageskerzen. Alle Intervalle verwenden UTC. Wochen beginnen montags, Monate am Monatsersten. Nur vollständige Kerzen werden übernommen.
+„19 Zeitrahmen“ lädt beim Öffnen eine Momentaufnahme der beiden Fusion-Modelle. Im Simulationsmodus wird nur das gewählte Intervall berechnet. Bis zu 41 Setup-Anzeigen stehen im jeweils ausgewählten Chart. Für den historischen Vergleich wird Binance Futures verwendet.
+Fib · Sichtbar folgt den sichtbaren Kerzen, Fib · Letzte 60 folgt dem jüngsten Fenster. Die Fusion-Modelle verwenden eigene feste Anker.
+ZIP vollständig entpacken und Start.cmd starten. Fenster offen lassen. Kein Node.js erforderlich.
+Alternativ UNZERIA-Bitunix.html öffnen. Bei blockierten Datenabrufen den lokalen Starter verwenden.
+OpenTick zeigt dieselben Kerzen wie der Scanner. Die Quelle steht neben den Chart-Schaltern. Der Live-Ticker und das Orderbuch stammen bei Live-Verbindung von Bitunix. Bei Binance-Futures-Ersatzkerzen verwendet die letzte Preislinie den Kerzenschluss dieser Quelle.
+Indikatoren verändern nur die Ansicht. Zeichnungen werden je Markt und Datenquelle im Browser gespeichert. Long/Short-Werkzeuge sind Zeichnungen. Zonenchart öffnet die bisherige Ansicht. Fusion zeigt die Modelle und den historischen Vergleich, 41 Setups die gruppierten Prüfungen. Nicht alle Prüfungen sind eigenständige Signale. Eigene Näherungen ersetzen keine bestätigten Originalregeln. Über die Datenquelle lässt sich ein synthetischer Testchart aktivieren.
+Die Web-Chartkomponenten basieren auf https://github.com/RitOnchain/opentick (3ba5063485c87ef15105bb6d5d246f0aa3b249ff), MIT-Lizenz anbei. Lokale Anpassung ohne Orderausführung.
